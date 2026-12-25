@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Capstone: Full Self-Driving Stack: Waypoints, traffic lights and drive-by-wire on a real and simulated car"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. The work continues in [Path Planning for Autonomous Vehicles](https://github.com/sharathsrini/Path-Planning-For-Autonomous-Vehicles).*
+
 The final project of the Udacity Self-Driving Car Engineer Nanodegree, built as team **Auto.io**: a set of ROS nodes that drives a car around a track, stops at red lights and controls the throttle, brake and steering. The same code runs in the simulator and on Udacity's test car.
 
 **Team:** Nahas Pareekutty (lead), [Yogesh Mahawar](https://github.com/yogeshmahawar), [Sharath Srinivasan](https://github.com/sharathsrini).
@@ -43,6 +45,10 @@ roslaunch launch/styx.launch      # then start the simulator
 ```
 
 A [`Dockerfile`](Dockerfile) is included if you do not have ROS installed. Use `launch/site.launch` on the real car. The simulator and the ROS skeleton are Udacity's.
+
+### Credits
+
+The final project of Udacity's Self-Driving Car Engineer Nanodegree, by Nahas Pareekutty, Yogesh Mahawar and Sharath Srinivasan as team Auto.io. The ROS skeleton and simulator are Udacity's (MIT). The waypoint follower is from Autoware, © Nagoya University, and the `dbw_mkz` messages are from Dataspeed. Both keep their own notices in their files.
 
 ---
 
